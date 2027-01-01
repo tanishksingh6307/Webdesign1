@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Accessible Page</title>
+</head>
+<body>
+
+    <a href="#main">Skip to main content</a>
+    <br>
+
+    <a href="#help">Home Help</a>
+
+    <h1>Accessible Page</h1>
+
+    <main id="main">
+
+        <form role="search">
+
+            <label for="search">Search:</label>
+
+            <input type="search"
+                   id="search"
+                   name="search"
+                   aria-label="Search this page">
+
+            <button type="reset" aria-label="Clear search">
+                X
+            </button>
+
+        </form>
+
+        <p id="help">
+            Use the search box to search this page.
+        </p>
+
+    </main>
+
+</body>
+</html>
